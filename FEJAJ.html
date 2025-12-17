@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEJAJ GROUP | Specialized Trading & Engineering Solutions in the UAE</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom colors and font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // NEW COLOR PALETTE: Royal Black and Premium Gold
+                        'fejaj-primary': '#1a1a1a', // Dominant Deep Charcoal Black (Background, Authority)
+                        'fejaj-secondary': '#C0A04C', // Royal Gold Accent (Premium, Excellence)
+                        'fejaj-bg': '#F5F5F5', // Light off-white background
+                        'fejaj-light-text': '#fcfcfc', // Light text for dark backgrounds
+                        'fejaj-dark-text': '#1a1a1a', // Dark text for light backgrounds
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    keyframes: {
+                        'flow': {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%', opacity: 0.9 },
+                        }
+                    },
+                    animation: {
+                        'gradient-flow': 'flow 10s ease infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for high-impact hero gradient effect */
+        .hero-bg-gradient {
+            /* Using black, dark gray, and gold shades */
+            background: linear-gradient(-45deg, #1a1a1a, #444444, #C0A04C, #1a1a1a);
+            background-size: 400% 400%;
+        }
+        /* Custom scroll behavior for navigation links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <!-- Load Lucide Icons for professional look -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="font-sans bg-fejaj-bg text-fejaj-dark-text">
+
+    <!-- 1. HEADER & NAVIGATION (Sticky) - Light Background with Clear Logo and Text -->
+    <header class="sticky top-0 z-50 shadow-lg bg-fejaj-bg/95 backdrop-blur-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <!-- Logo Integration - NOW INCLUDES "SINCE 1998" BELOW THE BRAND NAME -->
+            <a href="#home" class="flex items-center">
+                <!-- Logo Image (Black, high-contrast on light background) -->
+                <img 
+                    src="https://i.postimg.cc/0zkdVLVw/image.png" 
+                    alt="FEJAJ Group Official Logo" 
+                    class="h-12 w-auto object-contain"
+                    onerror="this.style.display='none';" 
+                    id="logo-image"
+                >
+                <!-- Logo Text Label and Date (Stacked) -->
+                <div id="text-logo-label" class="ml-3 flex flex-col justify-center">
+                    <div class="flex items-baseline">
+                        <span class="text-2xl font-extrabold text-fejaj-dark-text tracking-tight">FEJAJ</span>
+                        <span class="text-2xl font-extrabold text-fejaj-secondary tracking-tight ml-1">GROUP</span>
+                    </div>
+                    <!-- New historical mention: Since 1998 -->
+                    <span class="text-xs font-medium text-gray-500 tracking-wider uppercase mt-0.5">Since 1998</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-fejaj-dark-text hover:text-fejaj-secondary transition duration-300 font-medium">Home</a>
+                <a href="#services" class="text-fejaj-dark-text hover:text-fejaj-secondary transition duration-300 font-medium">Services</a>
+                <a href="#about" class="text-fejaj-dark-text hover:text-fejaj-secondary transition duration-300 font-medium">About Us</a>
+                <a href="#contact" class="text-fejaj-dark-text hover:text-fejaj-secondary transition duration-300 font-medium">Contact</a>
+            </nav>
+
+            <!-- CTA Button (Desktop) -->
+            <a href="#contact" class="hidden md:block bg-fejaj-secondary hover:bg-yellow-700 text-fejaj-primary font-semibold py-2 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Get a Quote
+            </a>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-fejaj-primary hover:bg-gray-100">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown (Kept dark for better text contrast inside the menu) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-fejaj-primary shadow-xl">
+            <nav class="px-2 pt-2 pb-4 space-y-1">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-fejaj-light-text hover:bg-gray-800">Home</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-fejaj-light-text hover:bg-gray-800">Services</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-fejaj-light-text hover:bg-gray-800">About Us</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-fejaj-light-text hover:bg-gray-800">Contact</a>
+                <a href="#contact" class="block text-center mt-2 mx-3 py-2 rounded-full bg-fejaj-secondary text-fejaj-primary font-semibold">Get a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section id="home" class="hero-bg-gradient animate-gradient-flow min-h-screen flex items-center justify-center text-center p-4">
+            <div class="max-w-4xl mx-auto py-20 px-6 bg-fejaj-primary/90 rounded-2xl shadow-2xl backdrop-blur-sm transform transition duration-500 hover:shadow-fejaj-secondary/50">
+                <!-- UPDATED HEADLINE TO INCLUDE AFRICA -->
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-fejaj-light-text mb-4 leading-tight">
+                    Engineering Excellence in the <span class="text-fejaj-secondary">UAE & AFRICA</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+                    FEJAJ GROUP delivers specialized trading and turnkey services in Irrigation, Landscaping, and Electrical Systems, powering the infrastructure of Dubai and the wider Emirates. **We also proudly extend our brand presence across Africa in Chad, Sudan, Cameroon, and Egypt.**
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#services" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-fejaj-primary bg-fejaj-secondary hover:bg-yellow-700 transition duration-300 transform hover:scale-105">
+                        Explore Our Solutions
+                    </a>
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 border border-fejaj-secondary text-base font-medium rounded-full shadow-lg text-fejaj-secondary bg-transparent hover:bg-fejaj-secondary hover:text-fejaj-primary transition duration-300 transform hover:scale-105">
+                        Call Us Today
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES SECTION -->
+        <section id="services" class="py-20 bg-fejaj-bg">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-fejaj-dark-text mb-4">Our Specialized Divisions</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                    Leveraging two main entities, **Fejaj Trading Est.** and **Fejaj Trading Co. LLC**, we cover critical infrastructure needs across multiple sectors.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                    <!-- Service Card 1: Irrigation -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-fejaj-secondary transform hover:shadow-2xl hover:scale-[1.02] transition duration-300 group">
+                        <i data-lucide="droplets" class="w-10 h-10 text-fejaj-secondary mb-4 group-hover:animate-pulse"></i>
+                        <h3 class="text-xl font-semibold text-fejaj-dark-text mb-3">Irrigation Equipment Trading</h3>
+                        <p class="text-gray-600">
+                            Leading suppliers of high-efficiency irrigation systems, components, and requisites for agricultural, commercial, and municipal projects. Smart water management solutions for the desert climate.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 2: Landscaping -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-fejaj-secondary transform hover:shadow-2xl hover:scale-[1.02] transition duration-300 group">
+                        <i data-lucide="tree-pine" class="w-10 h-10 text-fejaj-secondary mb-4 group-hover:animate-spin"></i>
+                        <h3 class="text-xl font-semibold text-fejaj-dark-text mb-3">Landscaping & Garden Services</h3>
+                        <p class="text-gray-600">
+                            Full-spectrum services from garden design and installation to long-term maintenance, creating lush, sustainable environments across commercial and residential properties.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 3: Electrical -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-fejaj-primary transform hover:shadow-2xl hover:scale-[1.02] transition duration-300 group">
+                        <i data-lucide="plug" class="w-10 h-10 text-fejaj-primary mb-4 group-hover:text-red-500"></i>
+                        <h3 class="text-xl font-semibold text-fejaj-dark-text mb-3">Electrical Fittings Trading</h3>
+                        <p class="text-gray-600">
+                            Reliable sourcing and distribution of certified electrical fittings, components, and accessories, ensuring quality and safety for construction and infrastructure projects.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 4: Lighting -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-fejaj-primary transform hover:shadow-2xl hover:scale-[1.02] transition duration-300 group">
+                        <i data-lucide="lightbulb" class="w-10 h-10 text-fejaj-primary mb-4 group-hover:text-fejaj-secondary"></i>
+                        <h3 class="text-xl font-semibold text-fejaj-dark-text mb-3">Light Fitting & Fixtures Trading</h3>
+                        <p class="text-gray-600">
+                            Specialized trading of innovative and energy-efficient light fittings and fixtures for architectural, commercial, and decorative applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ABOUT US / COMMITMENT SECTION -->
+        <section id="about" class="py-20 bg-fejaj-primary text-fejaj-light-text">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:flex lg:items-center lg:space-x-12">
+                    <div class="lg:w-1/2 mb-10 lg:mb-0">
+                        <h2 class="text-3xl sm:text-4xl font-bold mb-4">Our Commitment to the UAE</h2>
+                        <p class="text-lg opacity-90 mb-6">
+                            Established in Dubai, FEJAJ GROUP is driven by precision, professionalism, and prompt delivery. Our dual entity structure, **Fejaj Trading Est.** and **Fejaj Trading Co. LLC**, allows us to offer specialized focus in trading and execution across critical sectors.
+                        </p>
+                        <p class="opacity-80">
+                            We pride ourselves on being a trusted local partner, supplying high-grade materials and delivering expert installation services that meet the rigorous demands of the regional market.
+                        </p>
+                        <a href="#contact" class="mt-8 inline-flex items-center px-6 py-3 border border-fejaj-secondary text-sm font-medium rounded-full text-fejaj-secondary bg-transparent hover:bg-fejaj-secondary hover:text-fejaj-primary transition duration-300">
+                            Learn More About Our History
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Key Figures Section -->
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-6">
+                        <div class="bg-fejaj-light-text/10 p-6 rounded-xl shadow-xl border border-fejaj-secondary/50">
+                            <h3 class="text-4xl font-extrabold text-fejaj-secondary">25+</h3>
+                            <p class="mt-2 text-sm opacity-80">Years in the UAE Market</p>
+                        </div>
+                        <div class="bg-fejaj-light-text/10 p-6 rounded-xl shadow-xl border border-fejaj-secondary/50">
+                            <h3 class="text-4xl font-extrabold text-fejaj-secondary">100%</h3>
+                            <p class="mt-2 text-sm opacity-80">Client Satisfaction Goal</p>
+                        </div>
+                        <div class="bg-fejaj-light-text/10 p-6 rounded-xl shadow-xl border border-fejaj-secondary/50">
+                            <h3 class="text-4xl font-extrabold text-fejaj-secondary">4</h3>
+                            <p class="mt-2 text-sm opacity-80">Core Business Verticals</p>
+                        </div>
+                        <div class="bg-fejaj-light-text/10 p-6 rounded-xl shadow-xl border border-fejaj-secondary/50">
+                            <h3 class="text-4xl font-extrabold text-fejaj-secondary">Dubai</h3>
+                            <p class="mt-2 text-sm opacity-80">Primary Operating Hub</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CONTACT SECTION -->
+        <section id="contact" class="py-20 bg-fejaj-bg">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-fejaj-dark-text mb-10">Contact Our Team in Dubai</h2>
+                
+                <div class="flex flex-col lg:flex-row gap-12">
+                    
+                    <!-- Contact Details (Left Column) -->
+                    <div class="lg:w-1/3 bg-white p-8 rounded-xl shadow-2xl border-l-8 border-fejaj-secondary">
+                        <h3 class="text-2xl font-semibold text-fejaj-dark-text mb-6">Quick Details</h3>
+                        
+                        <!-- Phone 1 -->
+                        <div class="flex items-start mb-6">
+                            <i data-lucide="phone-call" class="w-6 h-6 text-fejaj-secondary flex-shrink-0 mt-1 mr-4"></i>
+                            <div>
+                                <p class="text-gray-500 font-medium">Sales & Enquiries (Est.)</p>
+                                <a href="tel:+97142722168" class="text-lg font-bold text-fejaj-dark-text hover:text-fejaj-secondary transition duration-300">+971 4 272 2168</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone 2 -->
+                        <div class="flex items-start mb-6">
+                            <i data-lucide="smartphone" class="w-6 h-6 text-fejaj-secondary flex-shrink-0 mt-1 mr-4"></i>
+                            <div>
+                                <p class="text-gray-500 font-medium">General Trading (Co. LLC)</p>
+                                <a href="tel:+97142693323" class="text-lg font-bold text-fejaj-dark-text hover:text-fejaj-secondary transition duration-300">+971 4 269 3323</a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="flex items-start mb-6">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-fejaj-secondary flex-shrink-0 mt-1 mr-4"></i>
+                            <div>
+                                <p class="text-gray-500 font-medium">Headquarters</p>
+                                <p class="text-lg font-bold text-fejaj-dark-text">Dubai, United Arab Emirates (UAE)</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 mt-4 border-t border-gray-100">
+                             <p class="text-xs text-gray-400">FEJAJ Trading Est. & Co. LLC</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form (Right Column) -->
+                    <div class="lg:w-2/3 bg-white p-8 rounded-xl shadow-2xl">
+                        <h3 class="text-2xl font-semibold text-fejaj-dark-text mb-6">Send Us a Message</h3>
+                        <form action="#" method="POST" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-fejaj-secondary focus:border-fejaj-secondary transition duration-200" placeholder="Your Name" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-fejaj-secondary focus:border-fejaj-secondary transition duration-200" placeholder="your.email@company.com" required>
+                            </div>
+                            <div>
+                                <label for="service" class="block text-sm font-medium text-gray-700">Interested Service</label>
+                                <select id="service" name="service" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-fejaj-secondary focus:border-fejaj-secondary transition duration-200">
+                                    <option>General Inquiry</option>
+                                    <option>Irrigation Equipment</option>
+                                    <option>Landscaping Services</option>
+                                    <option>Electrical/Lighting Trading</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Your Message</label>
+                                <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-fejaj-secondary focus:border-fejaj-secondary transition duration-200" placeholder="Tell us about your project requirements..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full sm:w-auto inline-flex justify-center py-3 px-8 border border-transparent rounded-full shadow-md text-fejaj-primary bg-fejaj-secondary hover:bg-yellow-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-fejaj-secondary font-semibold transition duration-300 transform hover:scale-[1.02]">
+                                Send Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-fejaj-primary py-12 text-fejaj-light-text">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-fejaj-secondary/20 pb-8 mb-8">
+                
+                <!-- Brand Info -->
+                <div class="col-span-2 md:col-span-1">
+                    <h4 class="text-xl font-extrabold text-fejaj-secondary mb-3">FEJAJ GROUP</h4>
+                    <p class="text-sm text-gray-400">
+                        Reliability and quality for UAE infrastructure since establishment.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="text-gray-400 hover:text-fejaj-secondary transition duration-300">About Us</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-fejaj-secondary transition duration-300">Our Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-fejaj-secondary transition duration-300">Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Support</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-fejaj-secondary transition duration-300">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-fejaj-secondary transition duration-300">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-fejaj-secondary transition duration-300">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Footer -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Connect</h4>
+                    <p class="text-gray-400 text-sm mb-4">Dubai, United Arab Emirates</p>
+                    <div class="flex space-x-4">
+                        <!-- Social Media Icons (Placeholders) -->
+                        <a href="#" class="text-fejaj-secondary hover:text-white"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-fejaj-secondary hover:text-white"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-fejaj-secondary hover:text-white"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center text-sm text-gray-500 pt-4">
+                &copy; 1998 FEJAJ GROUP. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Icon Rendering -->
+    <script>
+        // Lucide Icons initialization
+        lucide.createIcons();
+
+        // Mobile Menu Toggle Logic
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Scroll animation for CTA click (smooth scroll fallback)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
