@@ -1,2 +1,0 @@
-
-FEJAJ GROUP
